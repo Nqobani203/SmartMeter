@@ -1,0 +1,245 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+header{
+    z-index: 999;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px 200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: 0.5s ease;
+}
+
+.brand{
+    color: white;
+    font-size: 1.5em;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+.nav{
+    position: relative;
+}
+.nav .nav-items a{
+    position: relative;
+    color: white;
+    font-size: 1em;
+    font-weight: 500;
+    text-decoration: none;
+    margin-left: 30px;
+    transition: 0.3s ease;
+}
+.nav .nav-items a:before{
+    content: '';
+    position: absolute;
+    background: white;
+    width:0;
+    height: 3px;
+    bottom: 0;
+    left: 0;
+    transition: 0.3s ease;
+}
+.nav .nav-items a:hover:before{
+    width:100%;
+}
+section{
+    padding: 100px 200px;
+}
+.home{
+    width: 100%;
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-image: linear-gradient(rgba(9, 24, 29, 0.9), rgba(9, 24, 29, 0.9)),
+      url("images/metermind12.jpg");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+.home:before{
+    z-index: 777;
+    content: '';
+    position: absolute;
+    background: rgba(3, 96, 251, 0.3);
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+.home video{
+    z-index: 000;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.content{
+    z-index: 888;
+    color: white;
+    width: 70%;
+    margin-top: 50px;
+    display: none;
+
+}
+.content.active{
+    display: block;
+}
+.content h2{
+    font-size: 3em;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    line-height: 70px;
+    margin-bottom: 40px;
+}
+.content h2 span{
+    font-size: 1.2em;
+    font-weight: 600;
+}
+.content p{
+    margin-bottom: 65px;
+}
+.content a{
+    background-color: white;
+    padding: 10px 30px;
+    width: 200px;
+    height: 50px;
+    border-radius: 2px;
+    color: rgb(47, 47, 173);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.2em;
+}
+.media-icons{
+    z-index: 888;
+    position: absolute;
+    right: 30px;
+    display: flex;
+    flex-direction: column;
+    transition: 0.5s ease;
+}
+.media-icons a{
+    color: white;
+    font-size: 1.7em;
+    transition: 0.3s ease;
+}
+.media-icons a:not(:last-child){
+    margin-bottom: 20px;
+}
+.media-icons a:hover{
+    transform: scale(1.5);
+}
+.slider-nav{
+    z-index: 888;
+    position: relative;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: translateY(80px);
+}
+.slider-nav .nav-btn{
+    width: 12px;
+    height: 12px;
+    background: white;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 0 2px rgba(255, 255, 255, 0.5);
+    transition: 0.3s ease;
+
+}
+.slider-nav .nav-btn.active{
+    background: #2696E9;
+}
+.slider-nav .nav-btn:not(:last-child){
+    margin-right: 20px;
+
+}
+.slider-nav .nav-btn:hover{
+    transform: scale(1.2);
+}
+.video-slider{
+    position: absolute;
+    width: 100%;
+    clip-path: circle(0% at 0 47%);
+}
+.video-slider.active{
+    clip-path: circle(150% at 0 47%);
+    transition: 3s ease;
+    transition-property: clip-path;
+}
+@media(max-width: 1040px){
+    header{
+        padding: 12px 21px;
+    }
+    section{
+        padding: 100px 21px;
+    }
+    .media-icons{
+        right: 15px;
+    }
+    .nav{
+       
+        display: none;
+        
+    }
+    .nav.active{
+        position: fixed;
+        width: 100%;
+        height: 100vh;
+        top: 0;
+        left: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: rgb(1, 1, 1, 0.5);
+    }
+    .menubtn{
+        background: url("images/menu.png")no-repeat;
+        background-size: 30px;
+        background-position: center;
+        width: 40px;
+        height: 40px;
+        cursor: pointer;
+        transition: 0.3s ease;
+    }
+    .menubtn.active{
+        z-index: 999;
+        background: url("images/close.jpg")no-repeat;
+        background-size: 25px;
+        background-position: center;
+        transition: 0.3s ease;
+    }
+    .nav .nav-items a{
+       margin: 20px;
+        color: black;
+        font-size: 1.2em;
+     }
+     .nav.active .nav-items{
+        background: white;
+        width: 600px;
+        margin: 20px;
+        padding: 40px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        border-radius: 5px;
+        box-shadow: 0 5px 25px rgb(1 1 1 /20%);
+     }
+     .nav .nav-items a:before{
+        background: black;
+        height: 5px;
+     }
+}

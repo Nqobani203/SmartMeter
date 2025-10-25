@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>MeterMind Technologies</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        
+        <div class="hero">
+            <video autoplay loop muted plays-inline class="back-video">
+                <source src="i/metermind4.mp4">
+           </video>
+            <nav>
+                <div class="logo"><a href="#">MeterMind Technology</a></div>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Solutions</a></li>
+                        <button class="Login"><a href="login.html">Login</a></button>
+                    </ul>
+                </div>
+           </nav>
+           <div class="background">
+                <h3>Smart Water | Electricity Metering Solutions</h3><br>
+                <p>
+                    Explore the forefront of utility management through our Smart Metering Solutions.
+                     Our cutting-edge technology enables you to track water and electricity usage in real-time, guaranteeing precise billing and resource efficiency.
+                     With user-friendly interfaces and effortless installation, managing your utility expenses becomes effortlessly simple.
+                     Rely on our dedication to data security for peace of mind as you benefit from remote monitoring and optimization
+                </p><br>
+                <button class="order"><a href="order.html">Place Order</a></button>
+            </div>
+           </div>
+        </div>
+    </body>
+</html>
+
+
+
+
+*{
+    text-decoration: none;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+.hero{
+    width: 100%;
+    height: 50px;
+    background-image: linear-gradient(rgba(12,3,51,0.3), rgba(12,3,51,0.3));
+    position:relative;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+nav{
+    width: 100%;
+    height: 50px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 20px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav .logo {
+    width: 80px;
+}
+nav ul li{
+    list-style: none;
+    display:inline-block;
+    position: relative;
+    margin-left: 40px;
+   
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+.Login{
+    background-color: rgb(77, 97, 179);
+    margin-left: 10px;
+    
+    border-radius: 10px;
+    padding: 10px;
+    width: 90px;
+    
+
+}
+.Login, a{
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+}
+.Login:hover{
+    border: none;
+    box-shadow: 1px 2px 1px 2px green;
+}
+.background{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: rgb(42, 54, 165);
+    margin-top: 10px;
+    border-radius: 1px;
+    padding-left: 12px;
+    height: 500px;
+}
+
+.background h3{
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+.background p{
+    font-size: 20px;
+    color:antiquewhite
+}
+.order{
+    background-color: white;
+    margin-left: 10px;
+    border-radius: 1px;
+    padding: 10px;
+    width: 200px;
+    height: 50px;
+    border: none;
+    color: rgb(47, 47, 173);
+}
+.order a{
+    color:blue;
+}
+.order:hover{
+    box-shadow: 1px 2px 1px 2px green;
+}
+.back-video{
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    z-index:1;
+}
+@media(min-aspect-ratio:16/9){
+    .vidoe{
+        width: 100%;
+        height: auto;
+    }
+}
+@media(min-aspect-ratio:16/9){
+    .vidoe{
+        width: 100%;
+        height: auto;
+    }
+}
